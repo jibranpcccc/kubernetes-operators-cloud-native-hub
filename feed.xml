@@ -4,10 +4,17 @@
     <title>Kubernetes Operators &amp; Cloud Native Hub</title>
     <link>https://kubernetes-operators-cloud-native-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Thu, 26 Nov 2026 06:06:44 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:41:27 GMT</lastBuildDate>
     <atom:link href="https://kubernetes-operators-cloud-native-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: r/Python Developer Community (Reddit)</title>
+      <link>https://www.reddit.com/r/Python/</link>
+      <guid isPermaLink="false">https://kubernetes-operators-cloud-native-hub.netlify.app/#kubernetes-operators-cloud-native-hub-forum-10-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 08:41:27 GMT</pubDate>
+      <description>Newly verified community added to Kubernetes Operators &amp; Cloud Native Hub: Official forum for Terraform modules, Vault secret management, Nomad orchestration, and Consul networking.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: HashiCorp Discuss Community (Forum)</title>
       <link>https://discuss.hashicorp.com</link>
       <guid isPermaLink="false">https://kubernetes-operators-cloud-native-hub.netlify.app/#kubernetes-operators-cloud-native-hub-github-9-2026-11-26</guid>
@@ -173,13 +180,6 @@
       <link>https://news.ycombinator.com</link>
       <guid isPermaLink="false">https://kubernetes-operators-cloud-native-hub.netlify.app/#kubernetes-operators-cloud-native-hub-forum-20261011-1-2026-10-29</guid>
       <pubDate>Thu, 29 Oct 2026 06:06:45 GMT</pubDate>
-      <description>Newly verified community added to Kubernetes Operators &amp; Cloud Native Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Hacker News Community (Forum)</title>
-      <link>https://news.ycombinator.com</link>
-      <guid isPermaLink="false">https://kubernetes-operators-cloud-native-hub.netlify.app/#kubernetes-operators-cloud-native-hub-forum-20261011-1-2026-10-27</guid>
-      <pubDate>Tue, 27 Oct 2026 06:07:16 GMT</pubDate>
       <description>Newly verified community added to Kubernetes Operators &amp; Cloud Native Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
     </item>
   </channel>
